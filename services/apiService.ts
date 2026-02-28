@@ -1,7 +1,7 @@
 
 import { SelectedCard } from '../types';
 
-const DIFY_API_KEY = 'app-wU9C3cqVvSdVSkSqsTaxhNC5'; 
+const DIFY_API_KEY = '……'; 
 
 /**
  * Provides a fresh interpretation from the Dify workflow.
